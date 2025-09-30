@@ -1,0 +1,63 @@
+# === Kotlin / Java (Gradle, IntelliJ IDEA) ===
+
+# Папки проекта IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Сборка и артефакты
+out/
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Логи
+*.log
+
+# Кэш
+.gradle/
+**/build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Локальные настройки
+local.properties
+
+# === Swift / Xcode ===
+
+# Директории Xcode
+DerivedData/
+xcuserdata/
+
+# Проекты
+*.xcworkspace
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# SwiftPM
+.build/
+
+# Артефакты
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Логи и кеши
+*.log
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+
+# Swift Package Manager dependencies
+/.swiftpm
+
+# === Общие системные файлы ===
+.DS_Store
+Thumbs.db
