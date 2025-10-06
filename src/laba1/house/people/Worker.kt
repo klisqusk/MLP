@@ -4,7 +4,7 @@ import house.apartment.Apartment
 
 class Worker(firstName: String, lastName: String) : Person(firstName, lastName) {
     fun work() {
-        println("Рабочий $this работает")
+        println("Рабочий $this работает.")
     }
 
     override fun settle(apartment: Apartment) {
