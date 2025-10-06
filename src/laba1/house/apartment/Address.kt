@@ -1,4 +1,4 @@
-package house.people
+package house.apartment
 
 class Address(
     val street: String,

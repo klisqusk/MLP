@@ -1,14 +1,14 @@
 package house.people
 
+import house.apartment.Address
 import house.apartment.Apartment
 
-// Абстрактный класс персон
 abstract class Person(
-    //первичный конструктор
     protected val firstName: String,
     protected val lastName: String
 ) {
-    //абстрактный конструктор
+    var address: Address? = null
+
     abstract fun settle(apartment: Apartment)
     abstract fun evict(apartment: Apartment)
 
